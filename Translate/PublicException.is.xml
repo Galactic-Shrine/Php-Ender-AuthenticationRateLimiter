@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.login_input_required">Upplýsingar sem þarf til að reyna að skrá sig eru ófullkomnir.</text>
+  <text key="ender.auth.login_limit_config">Aðalgreiningar eru ekki til staðar.</text>
+</translations>

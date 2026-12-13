@@ -1,0 +1,4 @@
+{
+  "ender.auth.login_input_required": "Die für den Anmeldeversuch erforderlichen Informationen sind unvollständig.",
+  "ender.auth.login_limit_config": "Die Anmeldelimits sind nicht verfügbar."
+}

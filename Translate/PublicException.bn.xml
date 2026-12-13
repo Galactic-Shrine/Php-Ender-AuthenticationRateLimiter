@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.login_input_required">সাইন করার জন্য যে তথ্য প্রয়োজন তা অসম্পূর্ণ ।</text>
+  <text key="ender.auth.login_limit_config">সাইন ইন-ইন সীমা পাওয়া যায়নি.</text>
+</translations>

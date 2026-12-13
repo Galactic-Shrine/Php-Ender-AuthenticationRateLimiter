@@ -1,0 +1,4 @@
+{
+  "ender.auth.login_input_required": "साइन-इन का प्रयास करने के लिए आवश्यक जानकारी अधूरा है।",
+  "ender.auth.login_limit_config": "साइन-इन सीमाएं अनुपलब्ध हैं।"
+}

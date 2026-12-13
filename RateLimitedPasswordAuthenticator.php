@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\Bridge\AuthenticationRateLimiter;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\Authentication\Password\PasswordAuthenticator;
 use GalacticShrine\Ender\RateLimiter\RateLimiter;
 use InvalidArgumentException;
@@ -20,7 +21,10 @@ final readonly class RateLimitedPasswordAuthenticator
         private int $WindowSeconds = 900,
     ) {
         if (strlen($KeySecret) < 32 || $AccountLimit < 1 || $SourceLimit < 1 || $WindowSeconds < 1) {
-            throw new InvalidArgumentException('Invalid login rate limiter configuration.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Invalid login rate limiter configuration.'),
+                'ender.auth.login_limit_config',
+            );
         }
     }
 
@@ -28,7 +32,10 @@ final readonly class RateLimitedPasswordAuthenticator
     public function Authenticate(string $Username, string $Password, string $ClientSource): LoginAttemptResult
     {
         if ($Username === '' || $ClientSource === '') {
-            throw new InvalidArgumentException('Username and client source are required.');
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Username and client source are required.'),
+                'ender.auth.login_input_required',
+            );
         }
         $AccountKey = $this->Key('account', strtolower($Username));
         $SourceKey = $this->Key('source', $ClientSource);

@@ -1,0 +1,2 @@
+ender.auth.login_input_required: "サインインを試みるために必要な情報は不完全です。"
+ender.auth.login_limit_config: "サインイン制限は利用できません。"

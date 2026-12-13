@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ig" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.auth.login_limit_config" xml:space="preserve"><source>Sign-in limits are unavailable.</source><target>Ọ bụrụ na ị na-ekwu, ị na-ekwu na-ekwu na-ekwu.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

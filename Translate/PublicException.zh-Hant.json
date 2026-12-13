@@ -1,0 +1,4 @@
+{
+  "ender.auth.login_input_required": "登入需要的資訊是不完整的。",
+  "ender.auth.login_limit_config": "簽入限制無法使用。"
+}

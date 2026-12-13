@@ -1,0 +1,4 @@
+{
+  "ender.auth.login_input_required": "A bejelentkezés megkísérléséhez szükséges információ hiányos.",
+  "ender.auth.login_limit_config": "A megadott határértékek nem állnak rendelkezésre."
+}

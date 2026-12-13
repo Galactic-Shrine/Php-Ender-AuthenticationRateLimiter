@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.login_input_required">Informasjonen som kreves for å prøve innlogging er ufullstendig.</text>
+  <text key="ender.auth.login_limit_config">Innloggingsgrenser er utilgjengelige.</text>
+</translations>

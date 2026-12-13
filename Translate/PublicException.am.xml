@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.login_input_required">መውሰድ ለማምረት የሚፈልገውን መረጃ አግኝቷል.</text>
+  <text key="ender.auth.login_limit_config">የንግድ መለያዎች አግኝቷል አይደለም.</text>
+</translations>

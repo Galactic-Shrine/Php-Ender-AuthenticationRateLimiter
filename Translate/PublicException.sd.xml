@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.auth.login_input_required">ثبت ڪرڻ جي ڪوشش ڪرڻ لاءِ لازم معلومات ناقص آهي.</text>
+  <text key="ender.auth.login_limit_config">ثبت ڪرڻ جي حد موجود نه آهي.</text>
+</translations>

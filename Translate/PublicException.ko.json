@@ -1,0 +1,4 @@
+{
+  "ender.auth.login_input_required": "로그인 시도에 필요한 정보는 불완전합니다.",
+  "ender.auth.login_limit_config": "로그인 제한은 사용할 수 없습니다."
+}

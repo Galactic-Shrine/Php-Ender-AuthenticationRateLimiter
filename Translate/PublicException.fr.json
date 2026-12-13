@@ -1,0 +1,4 @@
+{
+  "ender.auth.login_input_required": "Les informations nécessaires à la tentative de connexion sont incomplètes.",
+  "ender.auth.login_limit_config": "Les limites de connexion sont indisponibles."
+}
